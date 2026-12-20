@@ -1,0 +1,10 @@
+{
+  "name": "Cidade Dorme RPG",
+  "short_name": "Cidade Dorme",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#091525",
+  "theme_color": "#091525",
+  "icons": [{ "src": "./icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
+
